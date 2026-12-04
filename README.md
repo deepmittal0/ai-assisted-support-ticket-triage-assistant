@@ -1,5 +1,7 @@
 # AI-Assisted Support Ticket Triage Assistant
 
+![Who needs help first? Check who is blocked and how widely the incident affects the team before assigning a priority. ticket: T1   ·   priority: urgent](assets/project-illustration.jpg)
+
 **Portfolio project #36**  
 **Target roles:** Cloud & Technical Support  
 **Suggested stack:** Python, Gemini API
