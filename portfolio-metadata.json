@@ -1,0 +1,14 @@
+{
+  "description": "A support triage example that ranks tickets by who is blocked and how widely an incident affects the team.",
+  "topics": [
+    "ticket-triage",
+    "classification",
+    "evaluation",
+    "support-operations",
+    "python",
+    "sql",
+    "portfolio-project"
+  ],
+  "social_preview": "assets/social-preview.png",
+  "source_revision": "0be1c26bcaaa0f420884168f7b2684fa7ff5e45b"
+}

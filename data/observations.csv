@@ -1,0 +1,7 @@
+ticket,impact,blocked,expected
+T1,team,1,urgent
+T2,team,1,urgent
+T3,individual,1,normal
+T4,team,0,normal
+T5,individual,0,urgent
+T6,individual,0,normal

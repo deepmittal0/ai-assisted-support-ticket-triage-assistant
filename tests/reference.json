@@ -1,0 +1,39 @@
+{
+  "metrics": {
+    "True positives": 2,
+    "Urgent precision": 1.0,
+    "Urgent recall": 0.67
+  },
+  "rows": [
+    {
+      "ticket": "T1",
+      "expected": "urgent",
+      "predicted": "urgent"
+    },
+    {
+      "ticket": "T2",
+      "expected": "urgent",
+      "predicted": "urgent"
+    },
+    {
+      "ticket": "T3",
+      "expected": "normal",
+      "predicted": "normal"
+    },
+    {
+      "ticket": "T4",
+      "expected": "normal",
+      "predicted": "normal"
+    },
+    {
+      "ticket": "T5",
+      "expected": "urgent",
+      "predicted": "normal"
+    },
+    {
+      "ticket": "T6",
+      "expected": "normal",
+      "predicted": "normal"
+    }
+  ]
+}

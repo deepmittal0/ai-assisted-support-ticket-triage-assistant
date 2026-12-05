@@ -1,0 +1,1 @@
+Given one synthetic support ticket, return a priority label, justification, and an uncertainty flag. Escalate ambiguous cases to a human. Use only evidence in the ticket. This prompt is a comparison artifact. The reproducible baseline is the SQL classifier.
